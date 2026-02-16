@@ -121,6 +121,6 @@ npx live-server
 
 <div align="center">
 
-**صُنع بـ ❤️ بواسطة [Coder Nation](https://codernation.com)**
+**صُنع بـ ❤️ بواسطة [Coder Nation](https://coder-nation.com)**
 
 </div>
