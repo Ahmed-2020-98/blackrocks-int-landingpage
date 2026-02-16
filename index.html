@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="BLACK ROCKS International — شركة رائدة في مجال المقاولات والهندسة والخدمات المتكاملة">
+    <meta name="keywords" content="BLACK ROCKS, مقاولات, هندسة, نقل, تحلية مياه, سياحة, تكنولوجيا">
+    <title>BLACK ROCKS International | بلاك روكس الدولية</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+    <!-- ========== PRELOADER ========== -->
+    <div id="preloader" class="preloader">
+        <div class="preloader__inner">
+            <div class="preloader__logo">
+                <svg class="preloader__logo-svg" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" fill="white"
+                        font-family="Cairo, sans-serif" font-weight="900" font-size="28">BLACK ROCKS</text>
+                </svg>
+            </div>
+            <div class="preloader__progress">
+                <div class="preloader__progress-bar"></div>
+            </div>
+            <div class="preloader__counter">
+                <span class="preloader__counter-number">0</span><span>%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== SCROLL PROGRESS BAR ========== -->
+    <div class="scroll-progress">
+        <div class="scroll-progress__bar"></div>
+    </div>
+
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="header" id="header">
+        <div class="container header__container">
+            <a href="#" class="header__logo">
+                <span class="header__logo-text">BLACK</span>
+                <span class="header__logo-text header__logo-text--accent">ROCKS</span>
+            </a>
+            <nav class="header__nav" id="mainNav">
+                <ul class="header__nav-list">
+                    <li><a href="#hero" class="header__nav-link active">الرئيسية</a></li>
+                    <li><a href="#about" class="header__nav-link">من نحن</a></li>
+                    <li><a href="#services" class="header__nav-link">خدماتنا</a></li>
+                    <li><a href="#values" class="header__nav-link">قيمنا</a></li>
+                    <li><a href="#clients" class="header__nav-link">عملاؤنا</a></li>
+                    <li><a href="#contact" class="header__nav-link">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="header__cta btn btn--primary magnetic-btn">
+                <span>تواصل معنا</span>
+            </a>
+            <button class="header__burger" id="burgerBtn" aria-label="فتح القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ========== MOBILE MENU ========== -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__overlay"></div>
+        <div class="mobile-menu__content">
+            <ul class="mobile-menu__list">
+                <li><a href="#hero" class="mobile-menu__link">الرئيسية</a></li>
+                <li><a href="#about" class="mobile-menu__link">من نحن</a></li>
+                <li><a href="#services" class="mobile-menu__link">خدماتنا</a></li>
+                <li><a href="#values" class="mobile-menu__link">قيمنا</a></li>
+                <li><a href="#clients" class="mobile-menu__link">عملاؤنا</a></li>
+                <li><a href="#contact" class="mobile-menu__link">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <div class="hero__bg-image" data-parallax data-speed="0.3"></div>
+            <div class="hero__bg-overlay"></div>
+            <div class="hero__bg-lines">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="container hero__container">
+            <div class="hero__content">
+                <div class="hero__badge">
+                    <span class="hero__badge-dot"></span>
+                    <span>شركة عالمية رائدة منذ 2010</span>
+                </div>
+                <h1 class="hero__title">
+                    <span class="hero__title-line"><span class="word">نبني</span> <span
+                            class="word">الأحلام..</span></span>
+                    <span class="hero__title-line"><span class="word">نبني</span> <span
+                            class="word">المستقبل..</span></span>
+                    <span class="hero__title-line"><span class="word">نبني</span> <span class="word">معاً</span></span>
+                </h1>
+                <p class="hero__subtitle">نقدم حلولاً هندسية متكاملة تلبي تطلعات عملائنا وتتجاوز توقعاتهم، بخبرة عالمية
+                    وجودة لا تُضاهى</p>
+                <div class="hero__actions">
+                    <a href="#services" class="btn btn--primary btn--lg magnetic-btn">
+                        <span>استكشف خدماتنا</span>
+                        <i class="ri-arrow-left-line"></i>
+                    </a>
+                    <a href="#about" class="btn btn--outline btn--lg magnetic-btn">
+                        <span>تعرف علينا</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero__stats">
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="500">0</span><span class="hero__stat-plus">+</span>
+                    <span class="hero__stat-label">مشروع منجز</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="15">0</span><span class="hero__stat-plus">+</span>
+                    <span class="hero__stat-label">سنة خبرة</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="200">0</span><span class="hero__stat-plus">+</span>
+                    <span class="hero__stat-label">عميل راضي</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll-indicator">
+            <span class="hero__scroll-text">اكتشف المزيد</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about section" id="about">
+        <div class="section__bg-lines">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">من نحن</span>
+                <h2 class="section__title">رؤية عالمية<br><span class="text-accent">بمعايير استثنائية</span></h2>
+                <div class="section__divider"></div>
+            </div>
+            <div class="about__grid">
+                <div class="about__content" data-animate="fade-right">
+                    <p class="about__text about__text--lead">
+                        بلاك روكس الدولية هي مجموعة رائدة في مجال الخدمات المتكاملة، تأسست برؤية طموحة لتقديم أعلى
+                        معايير الجودة والابتكار في كل قطاع نعمل فيه.
+                    </p>
+                    <p class="about__text">
+                        نؤمن بأن النجاح الحقيقي يُبنى على أساس من الثقة والاحترافية. لذلك نسعى دائماً لتقديم حلول شاملة
+                        تلبي احتياجات عملائنا وتتجاوز تطلعاتهم، مستندين إلى فريق من الخبراء والمتخصصين في مختلف
+                        المجالات.
+                    </p>
+                    <div class="about__features">
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <i class="ri-shield-check-line"></i>
+                            </div>
+                            <div>
+                                <h4>جودة معتمدة</h4>
+                                <p>معايير جودة عالمية في جميع مشاريعنا</p>
+                            </div>
+                        </div>
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <i class="ri-global-line"></i>
+                            </div>
+                            <div>
+                                <h4>حضور عالمي</h4>
+                                <p>مشاريع في أكثر من 10 دول حول العالم</p>
+                            </div>
+                        </div>
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <i class="ri-team-line"></i>
+                            </div>
+                            <div>
+                                <h4>فريق محترف</h4>
+                                <p>أكثر من 1000 متخصص في مختلف المجالات</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about__image" data-animate="fade-left">
+                    <div class="about__image-wrapper" data-parallax data-speed="0.15">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+                            alt="مبنى حديث" loading="lazy">
+                    </div>
+                    <div class="about__image-badge">
+                        <span class="about__image-badge-number">15+</span>
+                        <span class="about__image-badge-text">سنة من التميز</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section class="services section section--dark" id="services">
+        <div class="section__bg-lines">
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">خدماتنا</span>
+                <h2 class="section__title">قطاعات متنوعة<br><span class="text-accent">حلول متكاملة</span></h2>
+                <div class="section__divider"></div>
+            </div>
+            <div class="services__grid">
+                <!-- Service 1 -->
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-card__icon">
+                        <i class="ri-building-2-line"></i>
+                    </div>
+                    <h3 class="service-card__title">قطاع المقاولات</h3>
+                    <p class="service-card__desc">تنفيذ مشاريع البنية التحتية والمباني التجارية والسكنية وفق أعلى
+                        المعايير الهندسية العالمية</p>
+                    <div class="service-card__number">01</div>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-card__icon">
+                        <i class="ri-truck-line"></i>
+                    </div>
+                    <h3 class="service-card__title">قطاع النقــل</h3>
+                    <p class="service-card__desc">خدمات نقل شاملة ومتكاملة بأسطول حديث ومتطور يغطي كافة المناطق</p>
+                    <div class="service-card__number">02</div>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-card__icon">
+                        <i class="ri-recycle-line"></i>
+                    </div>
+                    <h3 class="service-card__title">قطاع إعادة التدوير</h3>
+                    <p class="service-card__desc">حلول مبتكرة لإعادة التدوير والحفاظ على البيئة باستخدام أحدث التقنيات
+                    </p>
+                    <div class="service-card__number">03</div>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-card__icon">
+                        <i class="ri-drop-line"></i>
+                    </div>
+                    <h3 class="service-card__title">قطاع تحلية المياه ومعالجة الصرف الصحي</h3>
+                    <p class="service-card__desc">تقنيات متقدمة في تحلية المياه ومعالجة مياه الصرف الصحي بأعلى معايير
+                        الجودة</p>
+                    <div class="service-card__number">04</div>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-card__icon">
+                        <i class="ri-plane-line"></i>
+                    </div>
+                    <h3 class="service-card__title">قطاع السياحة والسفر</h3>
+                    <p class="service-card__desc">خدمات سياحية فاخرة وتجارب سفر استثنائية تناسب جميع الأذواق</p>
+                    <div class="service-card__number">05</div>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-card__icon">
+                        <i class="ri-computer-line"></i>
+                    </div>
+                    <h3 class="service-card__title">قطاع تكنولوجيا المعلومات</h3>
+                    <p class="service-card__desc">حلول تقنية ذكية وأنظمة معلومات متكاملة تواكب أحدث التطورات التكنولوجية
+                    </p>
+                    <div class="service-card__number">06</div>
+                </div>
+                <!-- Service 7 -->
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-card__icon">
+                        <i class="ri-megaphone-line"></i>
+                    </div>
+                    <h3 class="service-card__title">قطاع الإعلان</h3>
+                    <p class="service-card__desc">خدمات إعلانية وتسويقية إبداعية تعزز العلامات التجارية وتحقق الانتشار
+                    </p>
+                    <div class="service-card__number">07</div>
+                </div>
+                <!-- Service 8 -->
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-card__icon">
+                        <i class="ri-steering-line"></i>
+                    </div>
+                    <h3 class="service-card__title">قطاع المعدات الثقيلة</h3>
+                    <p class="service-card__desc">توفير وتأجير أحدث المعدات الثقيلة مع خدمات صيانة شاملة ومتخصصة</p>
+                    <div class="service-card__number">08</div>
+                </div>
+                <!-- Service 9 -->
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-card__icon">
+                        <i class="ri-car-line"></i>
+                    </div>
+                    <h3 class="service-card__title">قطاع تأجير السيارات</h3>
+                    <p class="service-card__desc">أسطول متنوع من السيارات الفاخرة والعملية بخدمات تأجير مرنة وموثوقة</p>
+                    <div class="service-card__number">09</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== VALUES SECTION ========== -->
+    <section class="values section" id="values">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">قيمنا</span>
+                <h2 class="section__title">مبادئ راسخة<br><span class="text-accent">تقود مسيرتنا</span></h2>
+                <div class="section__divider"></div>
+            </div>
+            <div class="values__grid">
+                <div class="value-card" data-animate="fade-up">
+                    <div class="value-card__icon">
+                        <i class="ri-lightbulb-flash-line"></i>
+                    </div>
+                    <h3 class="value-card__title">الابتكار</h3>
+                    <p class="value-card__desc">نبحث دائماً عن حلول مبتكرة وأفكار جديدة تضيف قيمة حقيقية لعملائنا
+                        ومشاريعنا</p>
+                </div>
+                <div class="value-card" data-animate="fade-up">
+                    <div class="value-card__icon">
+                        <i class="ri-award-line"></i>
+                    </div>
+                    <h3 class="value-card__title">التميز</h3>
+                    <p class="value-card__desc">نلتزم بأعلى معايير الجودة في كل ما نقوم به من أعمال ومشاريع</p>
+                </div>
+                <div class="value-card" data-animate="fade-up">
+                    <div class="value-card__icon">
+                        <i class="ri-hand-heart-line"></i>
+                    </div>
+                    <h3 class="value-card__title">النزاهة</h3>
+                    <p class="value-card__desc">نعمل بشفافية ومصداقية تامة في جميع تعاملاتنا مع عملائنا وشركائنا</p>
+                </div>
+                <div class="value-card" data-animate="fade-up">
+                    <div class="value-card__icon">
+                        <i class="ri-group-line"></i>
+                    </div>
+                    <h3 class="value-card__title">العمل الجماعي</h3>
+                    <p class="value-card__desc">نؤمن بقوة الفريق وأن النجاح الحقيقي يتحقق بالتعاون والعمل المشترك</p>
+                </div>
+                <div class="value-card" data-animate="fade-up">
+                    <div class="value-card__icon">
+                        <i class="ri-leaf-line"></i>
+                    </div>
+                    <h3 class="value-card__title">الاستدامة</h3>
+                    <p class="value-card__desc">نحرص على تطبيق ممارسات مستدامة تحافظ على البيئة للأجيال القادمة</p>
+                </div>
+                <div class="value-card" data-animate="fade-up">
+                    <div class="value-card__icon">
+                        <i class="ri-customer-service-2-line"></i>
+                    </div>
+                    <h3 class="value-card__title">خدمة العملاء</h3>
+                    <p class="value-card__desc">رضا عملائنا هو هدفنا الأول ونعمل على تحقيقه في كل خطوة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CLIENTS SECTION ========== -->
+    <section class="clients section section--dark" id="clients">
+        <div class="section__bg-lines">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">عملاؤنا</span>
+                <h2 class="section__title">شركاء النجاح<br><span class="text-accent">حول العالم</span></h2>
+                <div class="section__divider"></div>
+            </div>
+
+            <!-- Saudi Arabia -->
+            <div class="clients__country" data-animate="fade-up">
+                <h3 class="clients__country-title">
+                    <i class="ri-map-pin-line"></i>
+                    المملكة العربية السعودية
+                </h3>
+                <div class="clients__logos">
+                    <div class="client-logo">
+                        <div class="client-logo__inner">أرامكو</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="client-logo__inner">سابك</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="client-logo__inner">نيوم</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="client-logo__inner">البحر الأحمر</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="client-logo__inner">روشن</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UAE -->
+            <div class="clients__country" data-animate="fade-up">
+                <h3 class="clients__country-title">
+                    <i class="ri-map-pin-line"></i>
+                    الإمارات العربية المتحدة
+                </h3>
+                <div class="clients__logos">
+                    <div class="client-logo">
+                        <div class="client-logo__inner">إعمار</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="client-logo__inner">داماك</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="client-logo__inner">مبادلة</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="client-logo__inner">أدنوك</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Egypt -->
+            <div class="clients__country" data-animate="fade-up">
+                <h3 class="clients__country-title">
+                    <i class="ri-map-pin-line"></i>
+                    جمهورية مصر العربية
+                </h3>
+                <div class="clients__logos">
+                    <div class="client-logo">
+                        <div class="client-logo__inner">العاصمة الإدارية</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="client-logo__inner">أوراسكوم</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="client-logo__inner">المقاولون العرب</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="client-logo__inner">طلعت مصطفى</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">تواصل معنا</span>
+                <h2 class="section__title">مستعدون لبدء<br><span class="text-accent">مشروعك القادم</span></h2>
+                <div class="section__divider"></div>
+            </div>
+            <div class="contact__grid">
+                <div class="contact__info" data-animate="fade-right">
+                    <div class="contact__info-item">
+                        <div class="contact__info-icon"><i class="ri-map-pin-2-line"></i></div>
+                        <div>
+                            <h4>المقر الرئيسي</h4>
+                            <p>المملكة العربية السعودية، الرياض</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-item">
+                        <div class="contact__info-icon"><i class="ri-phone-line"></i></div>
+                        <div>
+                            <h4>اتصل بنا</h4>
+                            <p dir="ltr">+966 XX XXX XXXX</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-item">
+                        <div class="contact__info-icon"><i class="ri-mail-line"></i></div>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>info@blackrocks.com</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-item">
+                        <div class="contact__info-icon"><i class="ri-time-line"></i></div>
+                        <div>
+                            <h4>ساعات العمل</h4>
+                            <p>الأحد - الخميس | 8:00 ص - 5:00 م</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact__form" data-animate="fade-left">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="الاسم الكامل" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="الموضوع">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="رسالتك" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--lg magnetic-btn">
+                        <span>إرسال الرسالة</span>
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="footer">
+        <div class="footer__bg-lines">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">
+                        <span class="footer__logo-text">BLACK</span>
+                        <span class="footer__logo-text footer__logo-text--accent">ROCKS</span>
+                    </a>
+                    <p class="footer__brand-desc">شركة رائدة في مجال الخدمات المتكاملة، نقدم حلولاً مبتكرة وعالمية
+                        المعايير</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn"><i
+                                class="ri-linkedin-fill"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter"><i
+                                class="ri-twitter-x-fill"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><i
+                                class="ri-instagram-fill"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><i
+                                class="ri-facebook-fill"></i></a>
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <h4 class="footer__links-title">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#services">خدماتنا</a></li>
+                        <li><a href="#values">قيمنا</a></li>
+                        <li><a href="#clients">عملاؤنا</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4 class="footer__links-title">القطاعات</h4>
+                    <ul>
+                        <li><a href="#services">المقاولات</a></li>
+                        <li><a href="#services">النقل</a></li>
+                        <li><a href="#services">تحلية المياه</a></li>
+                        <li><a href="#services">تكنولوجيا المعلومات</a></li>
+                        <li><a href="#services">السياحة والسفر</a></li>
+                    </ul>
+                </div>
+                <div class="footer__newsletter">
+                    <h4 class="footer__links-title">النشرة البريدية</h4>
+                    <p>اشترك ليصلك آخر أخبارنا ومشاريعنا</p>
+                    <form class="footer__newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني">
+                        <button type="submit" class="btn btn--primary"><i class="ri-send-plane-fill"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 BLACK ROCKS International. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
